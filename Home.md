@@ -7,4 +7,5 @@
 <h1 align="center">Akeneo Plugin</h1>
 <p align="center">Plugin allowing to import data from Akeneo PIM to your Sylius store.</p>
 
-# Summary
+### Summary
+* [Install](Install)
