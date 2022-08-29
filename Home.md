@@ -8,4 +8,7 @@
 <p align="center">Plugin allowing to import data from Akeneo PIM to your Sylius store.</p>
 
 ### Summary
-* [Install](Install)
+* [Install](01 - Install)
+* [Usage](02 - Usage)
+* [Architecture & Customization](03 - Architecture & Customization)
+* [Contributing](04 - Contributing)
