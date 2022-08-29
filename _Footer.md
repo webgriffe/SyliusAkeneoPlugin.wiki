@@ -1,1 +1,1 @@
-Powered by [Webgriffe Srl](https://www.webgriffe.com/)
+Developed by [Webgriffe®](https://www.webgriffe.com/).
